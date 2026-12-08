@@ -14,5 +14,3 @@ A PHP and MYSQL web app with user registration, login and a dashboard.
 2. Copy this folder into `C:\xampp\htdocs\`.
 3. Create the database and `student` table in phpMyAdmin.
 4. Open `http://localhost/school/login.php` in your brower.
-
-6. 
